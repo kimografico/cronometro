@@ -1,0 +1,5 @@
+import './digito/digito.js'
+import './contenedor_digitos/contenedorDigitos.js'
+import './punto/punto.js'
+import './boton/boton.js'
+import './crono/crono.js'
